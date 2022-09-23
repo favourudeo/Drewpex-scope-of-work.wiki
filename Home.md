@@ -1,10 +1,11 @@
-# Table of Content
-1. [Drewpex Scope of Work](#Drewpex-Scope-of-Work)
+# Table of Contents
 1. [Project Scope](#Project-Scope)
 1. [Project Objective](#Project-Objective)
 1. [Deliverables](#Deliverables)
 1. [Timelines](#Timelines)
-
+1. [Milestones](#Milestones)
+1. [Final Approvals](#Final-Approvals)
+1. [All Parties Involved](#All-Parties-Involved)
 
 # Drewpex Scope of Work
 
